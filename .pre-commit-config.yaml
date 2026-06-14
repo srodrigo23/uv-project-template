@@ -1,0 +1,7 @@
+repos:
+  - repo: https://github.com/astral-sh/ruff-pre-commit
+    rev: v0.11.13  # usa la versión más reciente
+    hooks:
+      - id: ruff           # linter (corrige errores automáticamente)
+        args: [--fix]
+      - id: ruff-format    # formateador (reemplaza black)
